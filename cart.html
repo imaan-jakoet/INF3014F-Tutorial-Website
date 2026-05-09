@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart | Online Tech Gadget Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <div class="nav-logo">Online Tech Gadget Store</div>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="nav-hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <!-- NAVIGATION LINKS -->
+  <div class="nav-links">
+    <a href="TechStore.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="categories.html">Products</a>
+    <a href="brands.html">Brands</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html" class="nav-cart">🛒 Cart</a>
+  </div>
+  </nav>
+
+  <!-- PAGE HEADER: page title and description -->
+  <div class="page-header">
+    <h1>Cart</h1>
+    <p>Review items being purchased before checkout</p>
+  </div>
+  <hr class="header-divider">
+
+  <!-- CART LAYOUT: two-column layout — item list on left, summary panel on right -->
+  <div class="cart-layout">
+
+    <!-- LEFT COLUMN: list of items currently in the cart -->
+    <div class="cart-items">
+      <h2>Items Being Purchased</h2>
+
+      <!-- CART ITEM 1: ASUS TUF A15 laptop -->
+      <div class="cart-item-card">
+        <img src="ASUS TUF A15.jpg" alt="ASUS TUF A15">
+        <div class="cart-item-info">
+          <h4>ASUS TUF A15</h4>
+          <p>Ryzen 5 · 8GB · 512GB · RTX 3050</p>
+          <a href="#" class="btn-remove" title="Remove">🗑️</a>
+        </div>
+        <div class="cart-item-price">R14,999</div>
+      </div>
+
+      <!-- CART ITEM 2: DualSense PS5 controller -->
+      <div class="cart-item-card">
+        <img src="DualSense wireless controller PS5.webp" alt="DualSense PS5">
+        <div class="cart-item-info">
+          <h4>DualSense Wireless Controller</h4>
+          <p>For PS5 · White</p>
+          <a href="#" class="btn-remove" title="Remove"></a>
+        </div>
+        <div class="cart-item-price">R1,499</div>
+      </div>
+
+      <a href="categories.html" class="cart-continue">&#8592; Continue Shopping</a>
+    </div>
+
+    <!-- RIGHT COLUMN: delivery summary, payment options, and checkout button -->
+    <div class="cart-summary-panel">
+      <div class="cart-summary-box">
+
+        <!-- DELIVERY DETAILS: subtotal and delivery cost summary -->
+        <h3> Delivery Details</h3>
+        <div class="summary-row"><span class="label">Subtotal (2 items)</span><span>R16,498</span></div>
+        <div class="summary-row"><span class="label">Delivery</span><span class="free">FREE</span></div>
+
+        <!-- PAYMENT OPTIONS: radio buttons for credit card, EFT, or PayFast -->
+        <h3> Payment Options</h3>
+        <div class="payment-options">
+          <label><input type="radio" name="pay" checked> Credit / Debit Card</label>
+          <label><input type="radio" name="pay"> EFT / Bank Transfer</label>
+          <label><input type="radio" name="pay"> PayFast</label>
+        </div>
+
+        <hr class="summary-divider">
+        <div class="summary-total">
+          <span>Total</span>
+          <span class="total-amount">R16,498</span>
+        </div>
+
+        <!-- CHECKOUT BUTTON: proceeds to the checkout page -->
+        <a href="checkout.html" class="btn-checkout">Checkout</a>
+        <p class="secure-note"> Secure &amp; encrypted payment</p>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ORDER CONFIRMATION -->
+  <div class="cart-confirm-note">
+    <p>After placing your order you will be taken to the
+      <a href="confirmation.html">Order Confirmation</a> page.
+    </p>
+  </div>
+
+  <!-- FOOTER: store contact info and branding -->
+  <footer>
+    <p class="footer-brand"> Online Tech Gadget Store</p>
+    <p>123 Innovation Drive, Cape Town, South Africa &nbsp;|&nbsp;
+      <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="254c4b434a655140464d42

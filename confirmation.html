@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Confirmed | Online Tech Gadget Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <div class="nav-logo">Online Tech Gadget Store</div>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="nav-hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <!-- NAVIGATION LINKS -->
+  <div class="nav-links">
+    <a href="TechStore.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="categories.html">Products</a>
+    <a href="brands.html">Brands</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html" class="nav-cart">🛒 Cart</a>
+  </div>
+  </nav>
+
+  <!-- PROGRESS BAR: all three steps shown, step 3 marked as active -->
+  <div class="confirm-progress">
+    <span class="step-done">1. Cart ✓</span>
+    &nbsp;&rarr;&nbsp;
+    <span class="step-done">2. Checkout ✓</span>
+    &nbsp;&rarr;&nbsp;
+    <span class="step-active">3. Order Confirmation</span>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>Order Confirmed!</h1>
+    <p>Your order has been received and is being processed</p>
+  </div>
+  <hr class="header-divider">
+
+  <!-- CONFIRMATION CONTENT -->
+  <div class="confirmation-box">
+
+    <!-- TICK ICON: visual confirmation that the order was successful -->
+    <img src="check.png" alt="Order confirmed" class="confirm-tick">
+
+    <p class="confirm-intro">
+      Thank you for shopping with us! Your order has been received and is being processed.
+    </p>
+
+    <!-- ORDER DETAILS CARD: order number, date, delivery estimate, items, total -->
+    <div class="order-details-card">
+      <h2>Order Details</h2>
+
+      <div class="detail-row">
+        <span class="detail-label">Order Number</span>
+        <span><strong>#OTG-2026-00341</strong></span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Order Date</span>
+        <span>6 March 2026</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Estimated Delivery</span>
+        <span class="detail-delivery">8–10 March 2026</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Delivery Address</span>
+        <span>123 Main Road, Cape Town, 8001</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Payment</span>
+        <span>Credit Card ****4321</span>
+      </div>
+
+      <hr class="summary-divider">
+
+      <div class="confirm-item-row">
+        <img src="ASUS TUF A15.jpg" alt="ASUS TUF">
+        <span class="item-name">ASUS TUF A15 (x1)</span>
+        <span class="item-price">R14,999</span>
+      </div>
+      <div class="confirm-item-row">
+        <img src="DualSense wireless controller PS5.webp" alt="DualSense">
+        <span class="item-name">DualSense Controller (x1)</span>
+        <span class="item-price">R1,499</span>
+      </div>
+
+      <hr class="summary-divider">
+      <div class="confirm-total-row">
+        <span>Total Paid</span>
+        <span>R16,498</span>
+      </div>
+    </div>
+
+    <!-- EMAIL BANNER: informs the customer a confirmation email was sent -->
+    <div class="confirm-email-banner">
+       A confirmation email has been sent to <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2d5e445d45426d48554c405d4148034e4240">[email&#160;protected]</a></strong>.
+      You can track your order using order number <strong>#OTG-2026-00341</strong>.
+    </div>
+
+    <!-- ACTION BUTTONS: continue shopping or contact support -->
+    <div class="confirm-actions">
+      <a href="TechStore.html" class="btn-continue-shopping">Continue Shopping</a>
+      <a href="contact.html" class="btn-contact-support">Contact Support</a>
+    </div>
+
+  </div>
+
+  <!-- FOOTER: store contact info and branding -->
+  <footer>
+    <p class="footer-brand"> Online Tech Gadget Store</p>
+    <p>123 Innovation Drive, Cape Town, South Af

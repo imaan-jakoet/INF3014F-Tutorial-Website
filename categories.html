@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products | Online Tech Gadget Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <div class="nav-logo">Online Tech Gadget Store</div>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="nav-hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <!-- NAVIGATION LINKS -->
+  <div class="nav-links">
+    <a href="TechStore.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="categories.html">Products</a>
+    <a href="brands.html">Brands</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html" class="nav-cart">🛒 Cart</a>
+  </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>Our Products</h1>
+    <p>Browse all categories</p>
+  </div>
+  <hr class="header-divider">
+
+  <!-- QUICK JUMP NAV: image-based anchor links to each product category section -->
+  <div class="quick-jump">
+    <a href="#smartphones">
+      <img src="Phones.jpg" alt="Smartphones">
+      <div class="qj-label">Smartphones</div>
+    </a>
+    <a href="#laptops">
+      <img src="Laptop.jpg" alt="Laptops">
+      <div class="qj-label">Laptops</div>
+    </a>
+    <a href="#tablets">
+      <img src="tablet.jpeg" alt="Tablets">
+      <div class="qj-label">Tablets</div>
+    </a>
+    <a href="#gaming">
+      <img src="video-game-controller-circle-icon-illustration-118295109.webp" alt="Gaming Accessories">
+      <div class="qj-label">Gaming Accessories</div>
+    </a>
+  </div>
+
+  <!-- PRODUCT LISTINGS: all product cards grouped by category section -->
+  <div class="products-wrapper">
+
+    <!-- SMARTPHONES SECTION: phone product cards with specs and pricing -->
+    <div id="smartphones" class="product-section">
+      <h2> Smart Phones</h2>
+      <p class="section-desc">Perfect for students, professionals &amp; everyday users</p>
+      <div class="product-grid">
+
+        <div class="product-card">
+          <img src="Samsung galaxy.webp" alt="Samsung Galaxy A16">
+          <h4>Samsung Galaxy A16</h4>
+          <p class="spec-short">128GB · LTE · Dual SIM</p>
+          <p class="spec-detail">6.7" Super AMOLED · 50MP · IP54</p>
+          <div class="price">R4,999</div>
+          <a href="product_samsung_galaxy_a16.html" class="btn-view-details">View Details</a>
+        </div>
+
+        <div class="product-card">
+          <img src="Xiomi Redmi A5.webp" alt="Xiaomi Redmi A5">
+          <h4>Xiaomi Redmi A5</h4>
+          <p class="spec-short">128GB · LTE · Dual SIM</p>
+          <p class="spec-detail">6.88" 120Hz Display · 5200mAh</p>
+          <div class="price">R2,299</div>
+          <a href="product_xiaomi_redmi_a5.html" class="btn-view-details">View Details</a>
+        </div>
+
+        <div class="product-card">
+          <img src="Apple iPhone 17 e.webp" alt="Apple iPhone 17e">
+          <h4>Apple iPhone 17e</h4>
+          <p class="spec-short">256GB · A18 Chip</p>
+          <p class="spec-detail">6.1" Super Retina XDR · 48MP</p>
+          <div class="price">R18,999</div>
+          <a href="product_apple_iphone_17e.html" class="btn-view-details">View Details</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- LAPTOPS SECTION: laptop product cards with specs and pricing -->
+    <div id="laptops" class="product-section">
+      <h2> Laptops</h2>
+      <p class="section-desc">Ideal for students, remote workers &amp; gamers</p>
+      <div class="product-grid">
+
+        <div class="product-card laptop">
+          <img src="Lenovo V15 G2.webp" alt="Lenovo V15 G2">
+          <h4>Lenovo V15 G2</h4>
+          <p class="spec-short">15.6" FHD Notebook</p>
+          <p class="spec-detail">Intel i5 · 8GB RAM · 256GB SSD</p>
+          <div class="price">R8,999</div>
+          <a href="product_lenovo_v15_g2.html" class="btn-view-details">View Details</a>
+        </div>
+
+        <div class="product-card laptop">
+          <img src="HP Laptop 250.jpg" alt="HP Laptop 250">
+          <h4>HP Laptop 250</h4>
+          <p class="spec-short">G9-N4500 · 8GB RAM</p>
+          <p class="spec-detail">256GB NVMe SSD · 15.6" FHD</p>
+          <div class="price">R7,499</div>
+          <a href="product_hp_laptop_250.html" class="btn-view-details">View Details</a>
+        </div>
+
+        <div class="product-card laptop">
+          <img src="ASUS TUF A15.jpg" alt="ASUS TUF A15">
+          <h4>ASUS TUF A15</h4>
+          <p class="spec-short">Ryzen 5 7535HS · 8GB RAM</p>
+          <p class="spec-detail">512GB SSD · RTX 3050 · 15.6"</p>
+          <div class="price">R14,999</div>
+          <a href="product_asus_tuf_a15.html" class="btn-view-details">View Details</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TABLETS SECTION: tablet product cards with specs and pricing -->
+    <div id="tablets" class="product-section">
+      <h2> Tablets</h2>
+      <p class="section-desc">Great for study, creative work &amp; entertainment</p>
+      <div class="product-grid">
+
+        <div class="product-card">
+          <img src="Huawei Matepad SE 11.png" alt="Huawei MatePad SE 11">
+          <h4>Huawei MatePad SE 11"</h4>
+          <p class="spec-short">Wi-Fi Only · 6GB RAM · 128GB</p>
+          <p class="spec-detail">11" Eye Comfort Display · M-Pen</p>
+          <div class="price">R5,499</div>
+          <a href="product_huawei_matepad_se11.html" class="btn-view-details">View Details</a>
+        </div>
+
+        <div class="product-card">
+          <img src="Samsung galaxy tab A9.webp" alt="Samsung Galaxy Tab A9+">
+          <h4>Samsung Galaxy Tab A9+</h4>
+          <p class="spec-short">8.7" · 4GB RAM · 64GB</p>
+          <p class="spec-detail">Snapdragon 695 · Android 13</p>
+          <div class="price">R6,299</div>
+          <a href="product_samsung_tab_a9.html" class="btn-view-details">View Details</a>
+        </div>
+
+        <div class="product-card">
+          <img src="Apple iPad 11inch A16.webp" alt="Apple iPad 11 A16">
+          <h4>Apple iPad 11" A16</h4>
+          <p class="spec-short">Wi-Fi · 128GB · A16 Chip</p>
+          <p class="spec-detail">Liquid Retina Display · iPadOS 18</p>
+          <div class="price">R14,999</div>
+          <a href="product_apple_ipad_11_a16.html" class="btn-view-details">View Details</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- GAMING ACCESSORIES SECTION: gaming peripheral product cards -->
+    <div id="gaming" class="product-section">
+      <h2> Gaming Accessories</h2>
+      <p class="section-desc">Level up your setup with top-rated gaming gear</p>
+      <div class="product-grid">
+
+        <div class="product-card">
+          <img src="DualSense wireless controller PS5.webp" alt="DualSense PS5 Controller">
+          <h4>DualSense Wireless Controller</h4>
+          <p class="spec-short">For PS5</p>
+          <p class="spec-detail">Haptic Feedback · Adaptive Triggers · USB-C</p>
+          <div class="price">R1,499</div>
+          <a href="product_dualsense_ps5.html" class="btn-view-details">View Details</a>
+        </div>
+
+        <div class="product-card">
+          <img src="Redragon Kumara Mechanical 80 RGB.jpg" alt="Redragon Kumara Keyboard">
+          <h4>Redragon Kumara</h4>
+          <p class="spec-short">Mechanical 80% · RE RGB</p>
+          <p class="spec-detail">Blue Switches · Anti-ghosting · Compact</p>
+          <div class="price">R899</div>
+          <a href="product_redragon_kumara.html" class="btn-view-details">View Details</a>
+        </div>
+
+        <div class="product-card">
+          <img src="Attack Shark G3.webp" alt="Attack Shark G3 Pro">
+          <h4>Attack Shark G3 Pro</h4>
+          <p class="spec-short">Lightspeed Wireless</p>
+          <p class="spec-detail">26000 DPI · 80 Hour Battery · Tri-Mode</p>
+          <div class="price">R1,199</div>
+          <a href="product_attack_shark_g3.html" class="btn-view-details">View Details</a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER: store contact info and branding -->
+  <footer>
+    <p class="footer-brand"> Online Tech Gadget Store</p>
+    <p>123 Innovation Drive, Cape Town, South Africa &nbsp;|&nbsp;
+      <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="721b1c141d320617111a15

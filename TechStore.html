@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Tech Gadget Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <div class="nav-logo">Online Tech Gadget Store</div>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="nav-hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <!-- NAVIGATION LINKS -->
+  <div class="nav-links">
+    <a href="TechStore.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="categories.html">Products</a>
+    <a href="brands.html">Brands</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html" class="nav-cart">🛒 Cart</a>
+  </div>
+  </nav>
+
+  <!-- PAGE HEADER: main store title and subtitle -->
+  <div class="page-header">
+    <h1>Online Tech Gadget Store</h1>
+    <p>Your one-stop shop for premium tech</p>
+  </div>
+  <hr class="header-divider">
+
+  <!-- HERO SECTION: welcome message and Shop Now -->
+  <section class="hero-section">
+    <p>
+      Welcome to the ultimate destination for high-performance technology and digital lifestyle
+      essentials. We specialize in providing a curated selection of the latest hardware,
+      professional-grade peripherals, and smart devices designed to elevate your productivity and
+      entertainment. Whether you are a developer building complex architectures, a competitive gamer
+      seeking a lag-free experience, or a student looking for reliable tools for your studies, we
+      offer the cutting-edge gear you need to stay ahead. Our mission is to bridge the gap between
+      innovation and accessibility, ensuring you have the right tech to power your ambitions.
+    </p>
+    <a href="categories.html" class="btn-shop-now">Shop Now</a>
+  </section>
+
+  <!-- SHOP BY CATEGORY: grid of category cards linking to product sections -->
+  <section class="categories-section">
+    <h2>Shop By Category</h2>
+
+    <div class="categories-grid">
+
+      <!-- CATEGORY CARD: Smartphones -->
+      <a href="categories.html#smartphones" class="category-card">
+        <img src="Phones.jpg" alt="Smartphones">
+        <div class="category-label">Smartphones</div>
+      </a>
+
+      <!-- CATEGORY CARD: Laptops -->
+      <a href="categories.html#laptops" class="category-card">
+        <img src="Laptop.jpg" alt="Laptops">
+        <div class="category-label">Laptops</div>
+      </a>
+
+      <!-- CATEGORY CARD: Tablets -->
+      <a href="categories.html#tablets" class="category-card">
+        <img src="tablet.jpeg" alt="Tablets">
+        <div class="category-label">Tablets</div>
+      </a>
+
+      <!-- CATEGORY CARD: Gaming Accessories -->
+      <a href="categories.html#gamingaccessories" class="category-card">
+        <img src="video-game-controller-circle-icon-illustration-118295109.webp" alt="Gaming Accessories">
+        <div class="category-label">Gaming Accessories</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- PROMOTIONAL VIDEOS -->
+  <!-- Two product promo videos: Huawei Matepad SE 11 & iPhone 17e -->
+  <section class="promo-videos-section">
+    <h2> Featured Products</h2>
+    <p class="promo-subtitle">Watch our latest product highlights before you shop.</p>
+
+    <div class="videos-grid">
+
+      <!-- VIDEO CARD 1: Huawei Matepad SE 11 promo video -->
+      <div class="video-card">
+        <h3>Huawei Matepad SE 11</h3>
+        <video controls>
+          <source src="PromoVid2.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <!-- VIDEO CARD 2: iPhone 17e promo video -->
+      <div class="video-card">
+        <h3>iPhone 17e</h3>
+        <video controls>
+          <source src="PromoVid1.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WISHLIST -->
+  <section class="wishlist-section">
+    <h2> My Wishlist</h2>
+    <p class="wishlist-subtitle">Click a product to add it to your wishlist.</p>
+
+    <div class="wishlist-grid">
+
+      <!-- WISHLIST ITEM 1: iPhone 17e -->
+      <label class="wishlist-item" for="wish1">
+        <input type="checkbox" id="wish1">
+        <span class="heart-icon">♡</span>
+        <img src="Apple iPhone 17 e.webp" alt="iPhone 17e">
+        <div class="product-name">iPhone 17e</div>
+        <div class="product-price">R 17 999</div>
+        <a href="cart.html" class="btn-add-cart">Add to Cart</a>
+      </label>
+
+      <!-- WISHLIST ITEM 2: Huawei Matepad SE 11 -->
+      <label class="wishlist-item" for="wish2">
+        <input type="checkbox" id="wish2">
+        <span class="heart-icon">♡</span>
+        <img src="Huawei Matepad SE 11.png" alt="Huawei Matepad SE 11">
+        <div class="product-name">Huawei Matepad SE 11</div>
+        <div class="product-price">R 5 499</div>
+        <a href="cart.html" class="btn-add-cart">Add to Cart</a>
+      </label>
+
+      <!-- WISHLIST ITEM 3: ASUS TUF Gaming Laptop -->
+      <label class="wishlist-item" for="wish3">
+        <input type="checkbox" id="wish3">
+        <span class="heart-icon">♡</span>
+        <img src="ASUS TUF A15.jpg" alt="ASUS TUF Gaming Laptop">
+        <div class="product-name">ASUS TUF Gaming Laptop</div>
+        <div class="product-price">R 22 999</div>
+        <a href="cart.html" class="btn-add-cart">Add to Cart</a>
+      </label>
+
+      <!-- WISHLIST ITEM 4: DualSense Gaming Controller -->
+      <label class="wishlist-item" for="wish4">
+        <input type="checkbox" id="wish4">
+        <span class="heart-icon">♡</span>
+        <img src="DualSense wireless controller PS5.webp" alt="Gaming Controller">
+        <div class="product-name">Pro Gaming Controller</div>
+        <div class="product-price">R 1 299</div>
+        <a href="cart.html" class="btn-add-cart">Add to Cart</a>
+      </label>
+
+    </div>
+
+    <!-- WISHLIST SUMMARY BAR -->
+    <div class="wishlist-summary">
+       Select items above to save to your Wishlist
+    </div>
+  </section>
+
+  <!-- CUSTOMER REVIEWS -->
+  <section class="reviews-section">
+    <h2> Customer Reviews</h2>
+
+    <div class="reviews-grid">
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Super fast delivery! The Lenovo laptop is perfect for university — handles everything with ease."</p>
+        <div class="reviewer">— Sipho M., Johannesburg</div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"ASUS TUF is an absolute beast. Best gaming laptop value I've found in SA."</p>
+        <div class="reviewer">— Liam T., Cape Town</div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p>"The Samsung Galaxy A16 camera is incredible. Battery lasts all day with heavy use!"</p>
+        <div class="reviewer">— Amara K., Durban</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER: store contact info and branding -->
+  <footer>
+    <p class="footer-brand"> Online Tech Gadget Store</p>
+    <p>
+      123 Innovation Drive, Cape Town, South Africa &nbsp;|&nbsp;
+      <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e68f888089a69283858e818782
